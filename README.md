@@ -42,7 +42,7 @@ These are practice runs with made-up data. The AI read 15 of 30 practice request
 
 - **It can misread a request.** That is why it shows the client's words beside what it read.
 - **The results are for the practice cases that were used while building.** New cases can go worse.
-- **It uses a small AI model,** so that it fits on a laptop. Reading a request takes about 8 seconds, and an AML review often takes about 40 seconds and sometimes more than a minute.
+- **It uses a small AI model,** so that it fits on a laptop. In our tests, reading a request took between 8 and 21 seconds, and an AML review often took about 40 seconds and sometimes more than a minute.
 - **The CRM, the client portal and the payments app are not in this copy.** Made-up client records take their place, and a person marks a payment as sent.
 - **It is a demo on one computer.** No real money moves, no real message is sent, and "today" is always 4 January 2027.
 
@@ -67,7 +67,7 @@ You need Windows, Python 3.13 and [Ollama](https://ollama.com/).
 5. Sign in as `service`, open "Requests" and then "New request". Choose "Phone" and paste: `priya nambiar rang, passed security. wants 2500 from the ISA to usual acct, no rush`
 6. Press "Let the AI fill it in". Confirm the client, approve the request as `teamleader`, and mark the payment as sent as `payments`.
 
-To see an AML review, sign in as `mlro`, open "AML reviews" and then "Find a client", choose FW1006 and press "Start review".
+To see an AML review, sign in as `mlro`, open "AML reviews" and then "Find a client", choose FW1006 and press "Start review". The black window may repeat the line "incorrect startxref pointer(1)" while it reads the papers. The review still works.
 
 ## Sources and licence
 
