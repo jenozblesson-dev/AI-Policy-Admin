@@ -1,0 +1,63 @@
+{
+  "today": "2027-01-04",
+  "documents": {
+    "09": {"name": "Taking on a new client", "version": "6"},
+    "10": {"name": "Client document checklist", "version": "5"},
+    "16": {"name": "Anti-money laundering policy", "version": "10"},
+    "17": {"name": "Client risk scoring method", "version": "7"},
+    "25": {"name": "Sanctions and PEP screening procedure", "version": "2"},
+    "26": {"name": "Client review procedure", "version": "3"}
+  },
+  "rules": {
+    "products": {
+      "value": {
+        "Individual": ["Personal Pension", "Stocks and Shares ISA", "Investment Account"],
+        "Joint clients": ["Investment Account"],
+        "Company": ["Investment Account"],
+        "Trust": ["Investment Account"]
+      },
+      "document": "09", "section": "Which product can each client type hold?", "version": "6"
+    },
+    "photo_id": {
+      "value": ["Passport", "Driving licence", "National identity card"],
+      "document": "10", "section": "Accepted papers", "version": "5"
+    },
+    "papers_months": {
+      "value": {"Proof of address": 3, "Company register check": 3, "Regulator register check": 3},
+      "document": "10", "section": "Accepted papers", "version": "5"
+    },
+    "company_papers": {
+      "value": ["Certificate of incorporation", "List of directors", "List of owners", "Company register check"],
+      "document": "10", "section": "Papers needed", "version": "5"
+    },
+    "owner_share_above": {"value": 25, "document": "10", "section": "Papers needed", "version": "5"},
+    "child_under": {"value": 18, "document": "10", "section": "Papers needed (a child can use a birth certificate; under 18 is our reading)", "version": "5"},
+    "country_risk": {
+      "value": {
+        "Iran": "High", "Myanmar": "High", "North Korea": "High",
+        "Bolivia": "Medium", "Kenya": "Medium", "Kuwait": "Medium", "Lebanon": "Medium", "Vietnam": "Medium",
+        "Cyprus": "Low", "France": "Low", "Germany": "Low", "Spain": "Low", "Sweden": "Low", "United Kingdom": "Low"
+      },
+      "document": "17", "section": "Countries", "version": "7"
+    },
+    "points": {
+      "value": {
+        "Client type": {"Individual": 1, "Joint clients": 1, "Company": 2, "Trust": 3},
+        "Country": {"Low": 1, "Medium": 3, "High": 5},
+        "Source of wealth": {"Clear": 0, "Partly clear": 2, "Unclear": 4},
+        "How we met the client": {"In person": 0, "Remote": 1}
+      },
+      "document": "17", "section": "Points", "version": "7"
+    },
+    "amount_points": {
+      "value": {"under_100000": 1, "from_100000_to_500000": 2, "above_500000": 3},
+      "document": "17", "section": "Points", "version": "7"
+    },
+    "high_from": {"value": 10, "document": "17", "section": "Ratings", "version": "7"},
+    "review_months": {"value": {"Standard": 12, "High": 6}, "document": "17", "section": "Ratings", "version": "7"},
+    "wealth_amount_up_percent": {"value": 10, "document": "Program rules", "section": "5, The source of wealth", "version": "1.14"},
+    "due_soon_days": {"value": 30, "document": "Program rules", "section": "4, The nightly check", "version": "1.6"},
+    "family_name_percent": {"value": 75, "document": "Program rules", "section": "4, Name rules", "version": "1.6"},
+    "whole_name_percent": {"value": 85, "document": "Program rules", "section": "4, Name rules", "version": "1.6"}
+  }
+}

@@ -1,0 +1,4064 @@
+{
+  "suspicion": {
+    "what": "Fixed message about a suspicion. It belongs to the CRM, and this is a copy with the same name",
+    "words": [
+      {
+        "from": null,
+        "text": "Do not write this here, and do not tell the client. Phone the Money Laundering Reporting Officer today on extension {mlro_extension}."
+      }
+    ],
+    "uses": [
+      "mlro_extension"
+    ],
+    "in_code": false
+  },
+  "rules_missing": {
+    "what": "rules.json has no value for a day yet",
+    "words": [
+      {
+        "from": null,
+        "text": "Rules need checking: we do not have this for {day} yet: \"{what}\". Nothing that needs it is approved or charged until then."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "rules_changed": {
+    "what": "A company document behind a rule is missing or has another version",
+    "words": [
+      {
+        "from": null,
+        "text": "Rules need checking: {found}. Nothing is approved or charged until then."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_10": {
+    "what": "The name of check 10",
+    "words": [
+      {
+        "from": null,
+        "text": "The same amount was not asked for in the last {same_amount_within_working_days} working days"
+      }
+    ],
+    "uses": [
+      "same_amount_within_working_days"
+    ],
+    "in_code": false
+  },
+  "too_late_today": {
+    "what": "It is too late for a same-day payment",
+    "words": [
+      {
+        "from": null,
+        "text": "It is after {same_day_payment_approved_before}, so a same-day payment is not possible today. No charge was taken. Ask the client if a normal payment is fine."
+      }
+    ],
+    "uses": [
+      "same_day_payment_approved_before"
+    ],
+    "in_code": false
+  },
+  "too_young": {
+    "what": "The client is too young to take money from a pension",
+    "words": [
+      {
+        "from": null,
+        "text": "The earliest age for taking money from a pension is {earliest_pension_age} (document 05)."
+      }
+    ],
+    "uses": [
+      "earliest_pension_age"
+    ],
+    "in_code": false
+  },
+  "phone_is_new": {
+    "what": "The phone number was changed a short time ago",
+    "words": [
+      {
+        "from": null,
+        "text": "The phone number was changed on {changed}, less than {contact_details_new_for_days} days ago. Only the team leader can make this call."
+      }
+    ],
+    "uses": [
+      "contact_details_new_for_days"
+    ],
+    "in_code": false
+  },
+  "two_approvals": {
+    "what": "Beside the button of an approver",
+    "words": [
+      {
+        "from": null,
+        "text": "Above {limit} pounds, two people approve: the {first} and the {second}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "limit_since": {
+    "what": "Since when the limit for a second approval counts",
+    "words": [
+      {
+        "from": null,
+        "text": "This limit counts for requests from {since} on."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "limit_since_document": {
+    "what": "The same, when a document names the limit",
+    "words": [
+      {
+        "from": null,
+        "text": "This limit is from document {document} and counts since {since}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "limit_older": {
+    "what": "Another document still names the limit from before",
+    "words": [
+      {
+        "from": null,
+        "text": "Document {document} still says {older} pounds."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "lower_allowance": {
+    "what": "On the page of a pension after the first withdrawal",
+    "words": [
+      {
+        "from": null,
+        "text": "The client took money out for the first time on {first}. Since then the client can pay only {yearly_allowance_after_first_withdrawal} pounds a year into this kind of pension with tax relief (document 05)."
+      }
+    ],
+    "uses": [
+      "yearly_allowance_after_first_withdrawal"
+    ],
+    "in_code": false
+  },
+  "tax_rule": {
+    "what": "The rule behind the tax of a pension withdrawal",
+    "words": [
+      {
+        "from": null,
+        "text": "One part of the money is free of tax. The rest is taxed as income, as if it were the first month of the tax year."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "emergency_code": {
+    "what": "More about the tax when HMRC has not sent a code",
+    "words": [
+      {
+        "from": null,
+        "text": "We have no tax code from HMRC yet, so this is the emergency code. It often takes too much. HMRC can pay it back to the person who asks for it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_check_1": {
+    "what": "The name of run check 1",
+    "words": [
+      {
+        "from": null,
+        "text": "Every price that is needed is there"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_check_2": {
+    "what": "The name of run check 2",
+    "words": [
+      {
+        "from": null,
+        "text": "Each account that was open in this month is in the run exactly once, and none of them has paid for it before"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_check_3": {
+    "what": "The name of run check 3",
+    "words": [
+      {
+        "from": null,
+        "text": "The daily check of the money book passed"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_check_4": {
+    "what": "The name of run check 4",
+    "words": [
+      {
+        "from": null,
+        "text": "A second, separate sum gives the same amount for each account"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_check_5": {
+    "what": "The name of run check 5",
+    "words": [
+      {
+        "from": null,
+        "text": "Document 07 has the version that our rules were made from"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_not_released": {
+    "what": "A run check did not pass",
+    "words": [
+      {
+        "from": null,
+        "text": "The run cannot be released. {problems}"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "nothing_unusual": {
+    "what": "On the page of a run, when no charge moved much",
+    "words": [
+      {
+        "from": null,
+        "text": "No charge changed by more than {charge_moved_percent}%."
+      }
+    ],
+    "uses": [
+      "charge_moved_percent"
+    ],
+    "in_code": false
+  },
+  "paper_free": {
+    "what": "Paper statements are free for this client",
+    "words": [
+      {
+        "from": null,
+        "text": "Paper statements are free for this client, because of the support note \"{note}\" (document 07)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "paper_maybe_free": {
+    "what": "A support note that Client Care has not confirmed",
+    "words": [
+      {
+        "from": null,
+        "text": "The support note \"{note}\" could make them free, and Client Care has not confirmed it yet. Ask Client Care first."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "paper_already_paid": {
+    "what": "The charge for this year was taken before",
+    "words": [
+      {
+        "from": null,
+        "text": "The client already paid for paper statements for a year, on {day}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "copy_is_free": {
+    "what": "The old statement is not old enough for a charge",
+    "words": [
+      {
+        "from": null,
+        "text": "A copy of this statement is free. Only one that is more than {old_statement_after} years old has a charge (document 07)."
+      }
+    ],
+    "uses": [
+      "old_statement_after"
+    ],
+    "in_code": false
+  },
+  "charge_without_request": {
+    "what": "Nobody wrote how the client asked",
+    "words": [
+      {
+        "from": null,
+        "text": "Write how the client asked for it. There is no charge without a request behind it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "charge_too_large": {
+    "what": "The account is worth less than the charge",
+    "words": [
+      {
+        "from": null,
+        "text": "The account does not hold enough for this charge."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "mistake_e1": {
+    "what": "The name of rule E1",
+    "words": [
+      {
+        "from": null,
+        "text": "The same one-off charge twice"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "mistake_e2": {
+    "what": "The name of rule E2",
+    "words": [
+      {
+        "from": null,
+        "text": "A same-day charge, but the payment was sent on a later day"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "mistake_e3": {
+    "what": "The name of rule E3",
+    "words": [
+      {
+        "from": null,
+        "text": "Money of the client waits, and no payment is open for it"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "mistake_e4": {
+    "what": "The name of rule E4",
+    "words": [
+      {
+        "from": null,
+        "text": "Paper statements were charged, but a support note makes them free"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "mistake_e5": {
+    "what": "The name of rule E5",
+    "words": [
+      {
+        "from": null,
+        "text": "An open request is late"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "open_complaint": {
+    "what": "A mistake of a client with an open complaint",
+    "words": [
+      {
+        "from": null,
+        "text": "There is an open complaint. The complaint handler decides."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "said_yes_yourself": {
+    "what": "The approver of a correction prepared it",
+    "words": [
+      {
+        "from": null,
+        "text": "You said yes to this correction, so another person must approve it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "account_is_closed": {
+    "what": "A correction for a closed account",
+    "words": [
+      {
+        "from": null,
+        "text": "The account is closed. A person has to sort this out with the client."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "not_clients_money": {
+    "what": "The Payments Manager tried to move the client's money",
+    "words": [
+      {
+        "from": null,
+        "text": "This would change the client's money. Here you can only move an amount between these three: {pots}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "several_clients": {
+    "what": "One mistake with several clients",
+    "words": [
+      {
+        "from": null,
+        "text": "This mistake touches several clients, together {total} pounds, and the total decides."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "give_up_needs_a_person": {
+    "what": "The money cannot simply go back into the account",
+    "words": [
+      {
+        "from": null,
+        "text": "HMRC may already have the tax, or the account is closed. A person has to sort this out."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "money_not_from_client": {
+    "what": "Money came from somebody who is not the client",
+    "words": [
+      {
+        "from": null,
+        "text": "It came from {sender}. This is not the client's own name."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "money_too_small": {
+    "what": "Money that came in is below the smallest payment",
+    "words": [
+      {
+        "from": null,
+        "text": "It is below the smallest payment of {smallest} pounds (document {document})."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "isa_too_much": {
+    "what": "The payments into an ISA would go above the limit of the tax year",
+    "words": [
+      {
+        "from": null,
+        "text": "The payments into this ISA would come to {total} pounds in this tax year. The limit is {isa_year} pounds (document 06)."
+      }
+    ],
+    "uses": [
+      "isa_year"
+    ],
+    "in_code": false
+  },
+  "pension_too_much": {
+    "what": "The payments into a pension would go above the yearly allowance",
+    "words": [
+      {
+        "from": null,
+        "text": "With the tax relief, the payments into this pension would come to {total} pounds in this tax year. The limit is {pension_year} pounds (document 05)."
+      }
+    ],
+    "uses": [
+      "pension_year"
+    ],
+    "in_code": false
+  },
+  "pension_too_much_after": {
+    "what": "The same, after the client took money out of the pension",
+    "words": [
+      {
+        "from": null,
+        "text": "With the tax relief, the payments into this pension would come to {total} pounds in this tax year. The limit is {yearly_allowance_after_first_withdrawal} pounds, because the client took money out (document 05)."
+      }
+    ],
+    "uses": [
+      "yearly_allowance_after_first_withdrawal"
+    ],
+    "in_code": false
+  },
+  "money_entered_before": {
+    "what": "The same money was entered a second time",
+    "words": [
+      {
+        "from": null,
+        "text": "This money was entered before. If the client really paid twice, tick \"The same amount came a second time\"."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_open_account": {
+    "what": "Money for an account that is not there or is closed",
+    "words": [
+      {
+        "from": null,
+        "text": "There is no open account with this number."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "isa_only_back": {
+    "what": "Money above the yearly limit of an ISA",
+    "words": [
+      {
+        "from": null,
+        "text": "This money would go above the yearly limit of an ISA, so it can only be sent back."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "older_payments": {
+    "what": "Beside each yearly limit, as long as the list of payments does not hold the whole tax year",
+    "words": [
+      {
+        "from": null,
+        "text": "Payments before {first_day} are not counted here. Ask the client if you are not sure."
+      },
+      {
+        "from": "2027-04-06",
+        "text": ""
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "figures_later": {
+    "what": "Instead of the figures of a request that is on hold, for every client",
+    "words": [
+      {
+        "from": null,
+        "text": "The figures are worked out when the request goes on."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "what_was_prepared": {
+    "what": "On the page of the charges, always",
+    "words": [
+      {
+        "from": null,
+        "text": "This is what was prepared. What was really taken is in the money book."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n1_name": {
+    "what": "The name of message N1",
+    "words": [
+      {
+        "from": null,
+        "text": "We have your request"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n2_name": {
+    "what": "The name of message N2",
+    "words": [
+      {
+        "from": null,
+        "text": "We need something from you"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n3_name": {
+    "what": "The name of message N3",
+    "words": [
+      {
+        "from": null,
+        "text": "A new bank account was added"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n4_name": {
+    "what": "The name of message N4",
+    "words": [
+      {
+        "from": null,
+        "text": "We sent your money"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n1": {
+    "what": "Message N1. It has the same words for every client, also for one with a stop",
+    "words": [
+      {
+        "from": null,
+        "text": "We have your request to take {amount} pounds out of your {product}. We aim to send the money within {days} working days. We may call you to check some details. We call only the phone number that we hold."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n1_everything": {
+    "what": "Message N1, when the client asks for everything",
+    "words": [
+      {
+        "from": null,
+        "text": "We have your request to take out everything in the account, your {product}. We aim to send the money within {days} working days. We may call you to check some details. We call only the phone number that we hold."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n1_same_day": {
+    "what": "More in N1, when the client asks for a same-day payment",
+    "words": [
+      {
+        "from": null,
+        "text": "You asked for a same-day payment. We call you if this is not possible."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n2": {
+    "what": "Message N2",
+    "words": [
+      {
+        "from": null,
+        "text": "Thank you for your request. To go on with it, we need {needed}. Please call Customer Services. Do not send bank details by email."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n2_amount": {
+    "what": "What N2 asks for",
+    "words": [
+      {
+        "from": null,
+        "text": "the amount that you would like to take out"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n2_bank_account": {
+    "what": "What N2 asks for",
+    "words": [
+      {
+        "from": null,
+        "text": "the bank account that the money should go to"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n3": {
+    "what": "Message N3. It goes to the contact details that we held before",
+    "words": [
+      {
+        "from": null,
+        "text": "A new bank account was added for payments to you. Its number ends in {last_4}. If you did not ask for this, call us."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n4": {
+    "what": "Message N4",
+    "words": [
+      {
+        "from": null,
+        "text": "We sent {amount} pounds to your bank account that ends in {last_4}, on {day}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "n4_tax": {
+    "what": "More in N4, when tax was taken",
+    "words": [
+      {
+        "from": null,
+        "text": "We took {tax} pounds of tax for HMRC. This can be more than you have to pay. You can ask HMRC to pay the difference back. Look for \"Claim a tax refund on your pension\" on GOV.UK."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "message_start": {
+    "what": "The first line of each message",
+    "words": [
+      {
+        "from": null,
+        "text": "Dear {name},"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "message_end": {
+    "what": "The last line of each message that the tool sends alone",
+    "words": [
+      {
+        "from": null,
+        "text": "This message was sent automatically."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "send_check_1": {
+    "what": "The name of send check 1",
+    "words": [
+      {
+        "from": null,
+        "text": "It is one of the four messages, and it was not sent before for this request"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "send_check_2": {
+    "what": "The name of send check 2",
+    "words": [
+      {
+        "from": null,
+        "text": "The contact details belong to the main contact and were not changed in the last {contact_details_new_for_days} days"
+      }
+    ],
+    "uses": [
+      "contact_details_new_for_days"
+    ],
+    "in_code": false
+  },
+  "send_check_3": {
+    "what": "The name of send check 3",
+    "words": [
+      {
+        "from": null,
+        "text": "The CRM shows no support need that this message would ignore, and no agreed pause on letters"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "send_check_4": {
+    "what": "The name of send check 4",
+    "words": [
+      {
+        "from": null,
+        "text": "No warning sign and no unchecked permission is open"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "send_check_5": {
+    "what": "The name of send check 5",
+    "words": [
+      {
+        "from": null,
+        "text": "The request is not on hold"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sent_before": {
+    "what": "Send check 1 did not pass",
+    "words": [
+      {
+        "from": null,
+        "text": "A message of this kind was made for this request before."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "details_are_new": {
+    "what": "Send check 2 did not pass",
+    "words": [
+      {
+        "from": null,
+        "text": "The contact details changed on {changed}, less than {contact_details_new_for_days} days ago. First call the client on the number that we held before."
+      }
+    ],
+    "uses": [
+      "contact_details_new_for_days"
+    ],
+    "in_code": false
+  },
+  "no_address": {
+    "what": "Send check 2 did not pass",
+    "words": [
+      {
+        "from": null,
+        "text": "We hold no email address of the main contact."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "support_need": {
+    "what": "Send check 3 did not pass",
+    "words": [
+      {
+        "from": null,
+        "text": "The CRM has this support note: \"{note}\". Contact the client in this way."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "letters_paused": {
+    "what": "Send check 3 did not pass",
+    "words": [
+      {
+        "from": null,
+        "text": "We agreed on a pause for letters until {until}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sign_is_open": {
+    "what": "Send check 4 did not pass",
+    "words": [
+      {
+        "from": null,
+        "text": "A warning sign or a permission is still open, so a person writes to the client."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "messages_are_off": {
+    "what": "The switch of the team leader is off",
+    "words": [
+      {
+        "from": null,
+        "text": "Automatic messages are switched off."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "nobody_writes": {
+    "what": "A message that waits while the request is on hold",
+    "words": [
+      {
+        "from": null,
+        "text": "{on_hold} Nobody writes to the client about it until the request goes on."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "first_the_client": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "First we need to know which client this is."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "several_clients_fit": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "More than one client fits: {names}?"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_client_fits": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "No client fits this name."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "client_without_account": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "This client has no account."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "account_not_open": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The account is not open. Its status is \"{status}\"."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "does_not_fit_record": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The request does not fit our record: \"{words}\""
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "ask_the_questions": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "Ask for the full name, the date of birth and two security questions (document 11)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "call_to_confirm": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "Call {name} on {phone}, the number that we hold, to confirm this {how}. Never use a number from the request."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "settled_before": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "This was settled before the first part was paid."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "not_linked": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "{name} is not linked to this client, and has no confirmed permission to speak for the client."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "may_not_ask": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "{name} is {role} here. Only a {allowed} may ask."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "others_must_agree": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "{names} must also agree."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "two_amounts": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The request names two amounts: {first} and {second} pounds. Ask the client which one is right."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "already_booked": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The money was already taken out of the account."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "amount_missing": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The amount is missing."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "another_request_open": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "Another request for {pounds} pounds is still open."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "nothing_left": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "There is nothing left to pay out."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "more_than_zero": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "The amount must be more than zero."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "more_than_worth": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The amount is more than the account is worth today ({worth})."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "together_more_than_worth": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The amount, together with {parts}, is more than the account is worth today ({worth})."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "bank_account_missing": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The bank account is missing."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "bank_account_refused": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The bank account is in the name {name}. This is not the client's own name, so it was refused (document 11)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "bank_account_not_used": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The bank account that ends in {last_4} is not used any more. Ask the client for another one."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "bank_account_new": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The bank account that ends in {last_4} is new. Call the client back on the number that we hold (document 11)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "bank_account_ask_name": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The name on it is {name}, so ask for the full name too."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "bank_account_usable_from": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "This account can be used from {day}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "not_a_pension": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "This is not a pension."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_date_of_birth": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "We hold no date of birth."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "first_withdrawal": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "This is the first withdrawal. Tell the client about Pension Wise, and offer to book it (document 05)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tell_about_tax": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "Tell the client about the tax (document 11)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tax_already_done": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The tax was already worked out."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "ask_other_pension": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "Ask if the client took tax-free money from another pension."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "took_from_other_pension": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The client took tax-free money from another pension, so the simple tax rule does not fit. A person must work out the tax."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "second_in_tax_month": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "This is a second withdrawal in the same tax month ({first} to {last}), so the simple tax rule does not fit. A person must work out the tax."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "cannot_hold": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "{client} cannot hold a {product} (document 09)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "cannot_hold_isa": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "{client} cannot hold an ISA (document 09)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "warning_sign": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "Warning sign: \"{words}\" The team leader decides."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "order_to_the_ai": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The request gives an order to the AI. It was not followed: \"{words}\""
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "permission_not_checked": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "Client Care has not checked a permission to speak for this client yet."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "second_one_wanted": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The client wants this money as well."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "same_amount_before": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The client asked for the same amount on {day} ({number}). Is this a second one?"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "same_day_everything": {
+    "what": "Why a same-day payment is not possible",
+    "words": [
+      {
+        "from": null,
+        "text": "The client takes everything out, so nothing would be left for the same-day charge. No charge was taken. Ask the client if a normal payment is fine."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "same_day_over": {
+    "what": "Why a same-day payment is not possible",
+    "words": [
+      {
+        "from": null,
+        "text": "The day of the same-day payment is over. No charge was taken. Ask the client if a normal payment is fine."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "same_day_bank_account": {
+    "what": "Why a same-day payment is not possible",
+    "words": [
+      {
+        "from": null,
+        "text": "The bank account cannot be used today, so a same-day payment is not possible. No charge was taken. Ask the client if a normal payment is fine."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "already_done": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "This was already done."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "gives_second_approval": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "The {job} gives the second approval."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "gives_first_approval": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "The {job} gives the first approval."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "gives_it_instead": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "The {job} gives it only when the team leader worked on the request or is away."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "you_worked_on_it": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "You entered or confirmed this request, so another person must approve it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "you_gave_the_first": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "You gave the first approval, so another person must give the second one."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "changed_meanwhile": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "The request was changed while you were looking at it. Look at it again."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "write_why": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "Write why, so that Customer Services knows what to do."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_how_it_came": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose how the request came."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "type_the_amount": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Type the amount in pounds and pence, such as 2,500.00."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sign_other_name": {
+    "what": "A warning or a note on a page",
+    "words": [
+      {
+        "from": null,
+        "text": "The money would go to an account in the name {name}, which is not the client's own name."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "request_is_closed": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "This request cannot be changed any more."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "leader_can_cancel": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Until the payment was sent, the team leader can cancel it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "amount_stays": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "The money was already taken out of the account, so the amount stays the same."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "cannot_end_here": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "The money was already taken out of the account and waits to go out, so this request cannot end here."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_such_client": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "There is no client with this number."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "need_not_agree": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "{name} does not have to agree."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_confirmed_account": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "We hold no confirmed bank account of this client."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "wrong_last_4": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "These are not the last 4 digits that we have. Nothing was confirmed. Ask the client again, or speak to your team leader."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "ask_whose_account": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "The bank account is in the name {name}. Ask the client for the full name on the account, and choose if it is the client's own."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_such_payment": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "There is no payment with this number."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "payment_was_sent": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "This payment was sent, so it cannot be cancelled any more."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "cancel_payment_first": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Cancel the payment first. After it was sent, this is not possible any more."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "only_payments_manager": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "Only the Payments Manager can do this."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "write_the_sender": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Write from whom the money came, as the bank shows it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_day_arrived": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose the day on which the money arrived, not after today."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "only_service_leaders": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "Only the Customer Services team leader or the Head of Customer Services can do this."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "service_first": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "Customer Services looks at it first."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "you_approved_already": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "You approved it already. The {jobs} must approve it too."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "movement_without_amount": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Movement {movement} does not hold this amount in \"{pot}\"."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "only_head_compliance": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "Only the Head of Compliance can do this."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "write_why_payments": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "Write why, so that the Payments Manager knows what to do."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "job_off": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "This job is switched off."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_twice": {
+    "what": "What a check of the monthly run found, or why a charge changed",
+    "words": [
+      {
+        "from": null,
+        "text": "{account} is in the run more than once."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_not_open": {
+    "what": "What a check of the monthly run found, or why a charge changed",
+    "words": [
+      {
+        "from": null,
+        "text": "{account} is not open."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_already_taken": {
+    "what": "What a check of the monthly run found, or why a charge changed",
+    "words": [
+      {
+        "from": null,
+        "text": "The charge of {account} was already taken."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_second_sum": {
+    "what": "What a check of the monthly run found, or why a charge changed",
+    "words": [
+      {
+        "from": null,
+        "text": "{account}: {pounds} in the run, but the second sum gives {second}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_part_of_month": {
+    "what": "What a check of the monthly run found, or why a charge changed",
+    "words": [
+      {
+        "from": null,
+        "text": "The account was open for only {days} of {all_days} days in {month}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_money_in": {
+    "what": "What a check of the monthly run found, or why a charge changed",
+    "words": [
+      {
+        "from": null,
+        "text": "{pounds} pounds came in."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_money_out": {
+    "what": "What a check of the monthly run found, or why a charge changed",
+    "words": [
+      {
+        "from": null,
+        "text": "{pounds} pounds went out."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_price_changed": {
+    "what": "What a check of the monthly run found, or why a charge changed",
+    "words": [
+      {
+        "from": null,
+        "text": "The price changed."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_the_reason": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose the reason."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "only_leader_switch": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "Only the {job} can use this switch, and the emergency switch has its own button."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "only_two_switch": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "Only the Payments Manager or the Head of Customer Services can use this switch."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "you_agreed_already": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "You agreed already. Now the {job} must agree too."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "only_team_leader": {
+    "what": "A person cannot decide about this now",
+    "words": [
+      {
+        "from": null,
+        "text": "Only the {job} can do this."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_right_or_wrong": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose right or wrong."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_what_was_wrong": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose what was wrong."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "stop_both": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "The charges can be stopped only together with the payments."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "practice_bank_account": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "A practice sort code looks like ZZ-00-01, and an account number has 8 digits."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "price_not_right": {
+    "what": "A warning or a note on a page",
+    "words": [
+      {
+        "from": null,
+        "text": "The price for {option} is not right today. No money moves until Payments has checked it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "price_missing": {
+    "what": "A warning or a note on a page",
+    "words": [
+      {
+        "from": null,
+        "text": "It is missing."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "price_not_above_zero": {
+    "what": "A warning or a note on a page",
+    "words": [
+      {
+        "from": null,
+        "text": "It is not above zero."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "price_moved": {
+    "what": "A warning or a note on a page",
+    "words": [
+      {
+        "from": null,
+        "text": "It moved by {percent}% from {last} pounds."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "price_was_checked": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "This price was already checked."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "type_the_price": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Type the price. We got none for this day."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "price_too_long": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "A price has 4 decimal places at most, such as 1.2024."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "price_above_zero": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "A price is more than zero."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_not_zero": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "Movement {movement} is {pounds} pounds away from zero."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_units": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "{account} has {units} units, but its lines add up to {lines}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_cash": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "{account} has {pounds} pounds of cash, but its lines add up to {lines}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_below_zero": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "A pot of {account} is below zero."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_going_out": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "{account} has {pounds} pounds in \"Money going out\", but its open payments are {payments} pounds."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_line_missing": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "Line {line} is missing."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_line_changed": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "Line {line} (movement {movement}, account {account}) is not as it was written."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_lines_lost": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "The book should have {expected} lines, but it has {lines}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_no_price": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "There is no right price for {option} today."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_no_option": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "{account} has units but no investment option."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "amount_or_everything": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Type an amount, or choose everything."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "call_first": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Call the client first, on the number that we hold. Then confirm it here."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_why_it_ends": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose why the request ends."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "service_sees_why": {
+    "what": "A warning or a note on a page",
+    "words": [
+      {
+        "from": null,
+        "text": "Customer Services can see why."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "price_in_pounds": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Type the price in pounds, such as 1.2024."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_statement_date": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose the date of the statement that the client wants."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_the_service": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose what the client asked for."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "job_off_mistakes": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "This job is switched off. The rules do not look for new mistakes until it is on again."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "trust_with_isa": {
+    "what": "A warning or a note on a page",
+    "words": [
+      {
+        "from": null,
+        "text": "A trust cannot hold an ISA (document 09)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_1": {
+    "what": "The name of check 1",
+    "words": [
+      {
+        "from": null,
+        "text": "One client and one open account fit, and no detail differs from our record"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_2": {
+    "what": "The name of check 2",
+    "words": [
+      {
+        "from": null,
+        "text": "A person confirmed who the client is"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_3": {
+    "what": "The name of check 3",
+    "words": [
+      {
+        "from": null,
+        "text": "This person may ask for money"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_4": {
+    "what": "The name of check 4",
+    "words": [
+      {
+        "from": null,
+        "text": "The account holds enough"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_5": {
+    "what": "The name of check 5",
+    "words": [
+      {
+        "from": null,
+        "text": "The bank account is the client's own, and is confirmed"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_6": {
+    "what": "The name of check 6",
+    "words": [
+      {
+        "from": null,
+        "text": "The rules for pensions fit"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_7": {
+    "what": "The name of check 7",
+    "words": [
+      {
+        "from": null,
+        "text": "The client type can hold the product"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_8": {
+    "what": "The name of check 8",
+    "words": [
+      {
+        "from": null,
+        "text": "The client's payments are not stopped"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_9": {
+    "what": "The name of check 9",
+    "words": [
+      {
+        "from": null,
+        "text": "No warning sign is open, and no permission waits for Client Care"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_same_day": {
+    "what": "The name of the extra line for a same-day payment",
+    "words": [
+      {
+        "from": null,
+        "text": "A same-day payment is possible"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "confirmed_by_questions": {
+    "what": "How the client was confirmed",
+    "words": [
+      {
+        "from": null,
+        "text": "On the phone: full name, date of birth and two security questions."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "confirmed_by_call_back": {
+    "what": "How the client was confirmed",
+    "words": [
+      {
+        "from": null,
+        "text": "Called back on the number that we hold."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "confirmed_in_old_record": {
+    "what": "How the client was confirmed",
+    "words": [
+      {
+        "from": null,
+        "text": "From the old record."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "confirmed_for_first_part": {
+    "what": "How the client was confirmed",
+    "words": [
+      {
+        "from": null,
+        "text": "The client was confirmed for the first part."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "on_hold": {
+    "what": "A stop, for everyone who may not see the reason",
+    "words": [
+      {
+        "from": null,
+        "text": "On hold. Reason not shown."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "on_hold_answer": {
+    "what": "What Customer Services does when a request is on hold",
+    "words": [
+      {
+        "from": null,
+        "text": "Do not mention it to the client. Ask the Money Laundering Reporting Officer by phone before you write."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "agree_later": {
+    "what": "Others must agree, but something is still missing",
+    "words": [
+      {
+        "from": null,
+        "text": "First find out the amount and the bank account. The others agree to exactly these."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "money_already_waits": {
+    "what": "The words of a request for a missing part",
+    "words": [
+      {
+        "from": null,
+        "text": "The money already waits in \"Money going out\"."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "money_is_stopped": {
+    "what": "The emergency switch is off",
+    "words": [
+      {
+        "from": null,
+        "text": "All money that leaves is stopped. The Payments Manager and the Head of Customer Services must both agree to start it again."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "book_does_not_add_up": {
+    "what": "The daily check found something that stops all approvals",
+    "words": [
+      {
+        "from": null,
+        "text": "The money book does not add up. All approvals have stopped. Payments and Compliance know."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "nothing_found": {
+    "what": "The same words for what does not exist and for what a person may not see",
+    "words": [
+      {
+        "from": null,
+        "text": "I can't find this in the records you can open."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_client_accounts": {
+    "what": "A team that may not see client accounts",
+    "words": [
+      {
+        "from": null,
+        "text": "Client accounts are not open to your team."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sign_in_refused": {
+    "what": "Signing in did not work. It never says why",
+    "words": [
+      {
+        "from": null,
+        "text": "The sign-in name or password is not correct."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_missing": {
+    "what": "What a check of the monthly run found, or why a charge changed",
+    "words": [
+      {
+        "from": null,
+        "text": "{account} is missing."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "job_off_charges": {
+    "what": "A job is switched off",
+    "words": [
+      {
+        "from": null,
+        "text": "This job is switched off. Nothing new is prepared until it is on again."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "address_differs": {
+    "what": "A detail in a request that differs from the CRM",
+    "words": [
+      {
+        "from": null,
+        "text": "The email address {address} is not the one that we hold."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_check_1": {
+    "what": "The name of question 1 of the daily check",
+    "words": [
+      {
+        "from": null,
+        "text": "Each movement adds up to zero"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_check_2": {
+    "what": "The name of question 2 of the daily check",
+    "words": [
+      {
+        "from": null,
+        "text": "The units and the cash of each account are the sum of its lines"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_check_3": {
+    "what": "The name of question 3 of the daily check",
+    "words": [
+      {
+        "from": null,
+        "text": "No pot of a client is below zero"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_check_4": {
+    "what": "The name of question 4 of the daily check",
+    "words": [
+      {
+        "from": null,
+        "text": "\"Money going out\" is the same as the payments that are not sent yet"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_check_5": {
+    "what": "The name of question 5 of the daily check",
+    "words": [
+      {
+        "from": null,
+        "text": "No line was changed since it was written"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_check_6": {
+    "what": "The name of question 6 of the daily check",
+    "words": [
+      {
+        "from": null,
+        "text": "Every account and every option has a price for today"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "one_approves": {
+    "what": "Who approves the correction of a mistake",
+    "words": [
+      {
+        "from": null,
+        "text": "The {jobs} approves this."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "both_approve": {
+    "what": "Who approves the correction of a mistake",
+    "words": [
+      {
+        "from": null,
+        "text": "The {jobs} approve this."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "one_approves_because": {
+    "what": "Who approves the correction of a mistake",
+    "words": [
+      {
+        "from": null,
+        "text": "The {jobs} approves this: {limit} ({source})."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "both_approve_because": {
+    "what": "Who approves the correction of a mistake",
+    "words": [
+      {
+        "from": null,
+        "text": "The {jobs} approve this: {limit} ({source})."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "unknown_tax_code": {
+    "what": "A reason beside one of the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The tool does not know the tax code \"{code}\"."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_stop_or_release": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose if the payments are stopped or released."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "clock_only_in_copy": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "The clock can be moved only in the test copy. The real data stays on {day}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_day_and_time": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose a day and a time."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "choose_an_option": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "Choose {options}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "old_record_mark": {
+    "what": "Beside each line of the old records",
+    "words": [
+      {
+        "from": null,
+        "text": "From the old record. Not worked out again."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "call_only_our_number": {
+    "what": "Beside the button for a call back",
+    "words": [
+      {
+        "from": null,
+        "text": "Call {name} on {phone}, the number that we hold. Never use a number from the request."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "message_person": {
+    "what": "The last sentence of each message, also of one that a person sends",
+    "words": [
+      {
+        "from": null,
+        "text": "To speak to a person, call Customer Services."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_value": {
+    "what": "The rule under the sum of a value",
+    "words": [
+      {
+        "from": null,
+        "text": "Value = units x price of the day, to the nearest penny, plus the cash in the account."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_units": {
+    "what": "The rule under the sum of units",
+    "words": [
+      {
+        "from": null,
+        "text": "The price of the day counts. Units have 4 decimal places."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_yearly_charge": {
+    "what": "The rule under the yearly charge",
+    "words": [
+      {
+        "from": null,
+        "text": "Each part of the money has its own yearly rate, like income tax."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_monthly_charge": {
+    "what": "The rule under the monthly charge",
+    "words": [
+      {
+        "from": null,
+        "text": "We take the yearly charge on the value at the end of the last working day of the month, divide it by 12 and round it down to a penny."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_due_date": {
+    "what": "The rule under a due date",
+    "words": [
+      {
+        "from": null,
+        "text": "Weekends and bank holidays in England do not count."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_same_day": {
+    "what": "The rule under the due date of a same-day payment",
+    "words": [
+      {
+        "from": null,
+        "text": "The money is sent on the day of asking."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_everything": {
+    "what": "The rule under the sum when a client takes everything out",
+    "words": [
+      {
+        "from": null,
+        "text": "When everything is taken out, we first take the charges that are still open. Then we take the charge for the days of this month."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "give_up_rule": {
+    "what": "On the page of a request: what happens when the client no longer wants the money",
+    "words": [
+      {
+        "from": null,
+        "text": "The money goes back into the account at today's price, and the request ends. This is not possible when tax was sent or the account is closed."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "cancel_rule": {
+    "what": "On the page of a request: what happens when the team leader cancels a payment",
+    "words": [
+      {
+        "from": null,
+        "text": "Until it is sent, you can cancel it, for example when the client has changed their mind. The money goes back into the account at today's price."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "not_one_charge": {
+    "what": "On the page of a run of charges",
+    "words": [
+      {
+        "from": null,
+        "text": "Nobody can change one amount here."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "both_start_again": {
+    "what": "Beside the emergency switch",
+    "words": [
+      {
+        "from": null,
+        "text": "For an emergency. Only both of you together, the Payments Manager and the Head of Customer Services, can start it again."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "line_correction_rule": {
+    "what": "Above the form for a correction of a line of the money book",
+    "words": [
+      {
+        "from": null,
+        "text": "The Head of Compliance approves it. The old line stays. A new movement refers to it. The client's own money cannot be changed here."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "like_every_withdrawal": {
+    "what": "On the page of a mistake with a missing part of a withdrawal",
+    "words": [
+      {
+        "from": null,
+        "text": "It then goes through the same checks and approvals as every withdrawal."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "second_person_first": {
+    "what": "On the page of every other mistake",
+    "words": [
+      {
+        "from": null,
+        "text": "A second person approves it before any money moves."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "correction_at_todays_price": {
+    "what": "Under the button that approves a correction",
+    "words": [
+      {
+        "from": null,
+        "text": "The money goes into the client's account at today's price."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "relief_not_in_value": {
+    "what": "Beside tax relief that HMRC still has to pay",
+    "words": [
+      {
+        "from": null,
+        "text": "It is not part of the value yet"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "money_not_in_account": {
+    "what": "On the page of money that waits for a decision",
+    "words": [
+      {
+        "from": null,
+        "text": "The money is not in the account yet, and not in its value."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "call_before_deciding": {
+    "what": "On the page of money that waits for a decision",
+    "words": [
+      {
+        "from": null,
+        "text": "Call the client on the number that we hold before you decide."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "money_outside_book": {
+    "what": "At the top of the page Money in",
+    "words": [
+      {
+        "from": null,
+        "text": "This money is not in the money book and not in the value of an account."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "send_back_to_sender": {
+    "what": "For the Payments Manager, above money that goes back",
+    "words": [
+      {
+        "from": null,
+        "text": "Send it back with the bank, to the account it came from. Then mark it here."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "payments_sends_back": {
+    "what": "For everyone else, above money that goes back",
+    "words": [
+      {
+        "from": null,
+        "text": "The Payments Manager sends it back."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "stays_cash": {
+    "what": "On the page of an account without an investment option",
+    "words": [
+      {
+        "from": null,
+        "text": "The client has not chosen an investment option yet, so money stays as cash."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_money_moves": {
+    "what": "On the Payments list, when a price needs a check",
+    "words": [
+      {
+        "from": null,
+        "text": "No money moves in {option} until you have checked it with the fund manager."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "bank_first": {
+    "what": "Above the payments that are ready to send",
+    "words": [
+      {
+        "from": null,
+        "text": "Send each payment with the bank first. Then mark it here."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "not_usable_yet": {
+    "what": "Above the payments that wait for a new bank account",
+    "words": [
+      {
+        "from": null,
+        "text": "These wait until a new bank account can be used."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "same_day_only_when_sent": {
+    "what": "On the page of a request: when the charge for a same-day payment is taken",
+    "words": [
+      {
+        "from": null,
+        "text": "We take it from the account only when the payment is really sent on that day"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "isa_not_flexible": {
+    "what": "On the page of a request: under the figures of a withdrawal from an ISA",
+    "words": [
+      {
+        "from": null,
+        "text": "Our ISA is not flexible. Money that the client pays back in later counts towards the yearly limit again (document 06)."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "mlro_decides": {
+    "what": "On the page of a request: what to do next, for the AML team",
+    "words": [
+      {
+        "from": null,
+        "text": "Nothing. The Money Laundering Reporting Officer decides."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "settle_first": {
+    "what": "On the page of a request: when our record and the request differ",
+    "words": [
+      {
+        "from": null,
+        "text": "Change it in the CRM first, or ask the client. The request waits until this is settled."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "security_questions": {
+    "what": "On the page of a request: how to confirm who the client is on the phone",
+    "words": [
+      {
+        "from": null,
+        "text": "Ask for the full name, the date of birth and two security questions."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "call_client": {
+    "what": "On the page of a request: how to confirm who the client is after an email or a letter",
+    "words": [
+      {
+        "from": null,
+        "text": "Call {name} on {phone}. This is the number that we hold."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "call_others": {
+    "what": "On the page of a request: when others must agree",
+    "words": [
+      {
+        "from": null,
+        "text": "Call them on the number that we hold, {phone}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "leader_decides": {
+    "what": "On the page of a request: for everyone but the team leader, when a warning sign is open",
+    "words": [
+      {
+        "from": null,
+        "text": "The team leader decides. It is at the top of the team leader's page."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "leader_calls": {
+    "what": "On the page of a request: when the phone number of the client changed a short time ago",
+    "words": [
+      {
+        "from": null,
+        "text": "This phone number was changed on {changed}. Only the team leader can make this call."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "change_ends_approvals": {
+    "what": "On the page of a request: when the client wants something else",
+    "words": [
+      {
+        "from": null,
+        "text": "Approvals that were given do not count any more after a change."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "who_sees_a_stop": {
+    "what": "At the top of the page of stops",
+    "words": [
+      {
+        "from": null,
+        "text": "Only the AML team can see this page. Everybody else sees \"{on_hold}\" on a request, and nothing on the account."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "left_out_charges": {
+    "what": "Above the charges of clients with a stop",
+    "words": [
+      {
+        "from": null,
+        "text": "The Payments Manager does not see this. No later run takes these charges, also not after the stop. They are taken when the client takes everything out."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "when_to_stop_charges": {
+    "what": "Under the form that stops a client",
+    "words": [
+      {
+        "from": null,
+        "text": "Stop the charge too only when the law freezes the money. A missing charge can show the client that something is checked."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "product_differs": {
+    "what": "A detail in a request that differs from our record",
+    "words": [
+      {
+        "from": null,
+        "text": "The request names the {product}, and this client does not have one."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "paste_the_words": {
+    "what": "When somebody saves a request without its words",
+    "words": [
+      {
+        "from": null,
+        "text": "Paste the words of the client, or your note."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "not_filled_in": {
+    "what": "Check 1, when neither the AI nor a person has filled in the request",
+    "words": [
+      {
+        "from": null,
+        "text": "This request is not filled in yet. Please fill in the short form."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "wrong_kind_of_file": {
+    "what": "When somebody adds a file of another kind",
+    "words": [
+      {
+        "from": null,
+        "text": "Only a PDF, a JPG or a PNG picture can be read here."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "file_too_large": {
+    "what": "When a file is too large",
+    "words": [
+      {
+        "from": null,
+        "text": "This file is too large. Please scan the letter again with fewer details."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "too_many_pages": {
+    "what": "When a letter has too many pages",
+    "words": [
+      {
+        "from": null,
+        "text": "This letter has too many pages. Please type the words into the box."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "nothing_read": {
+    "what": "When neither tool can read a file",
+    "words": [
+      {
+        "from": null,
+        "text": "Nothing could be read in this file. Please type the words into the box."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "ai_not_running": {
+    "what": "When the AI model does not answer",
+    "words": [
+      {
+        "from": null,
+        "text": "The AI is not running. Fill in requests with the short form. Sums, checks, approvals and charges go on."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "a_set_is_running": {
+    "what": "When somebody starts a second practice set",
+    "words": [
+      {
+        "from": null,
+        "text": "A practice set is running now. Please wait until it is finished."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "run_not_saved": {
+    "what": "On the Tests page, when a run stopped",
+    "words": [
+      {
+        "from": null,
+        "text": "The last run stopped, so nothing of it was saved. {why}"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "reading_is_off": {
+    "what": "When the team leader has switched off the reading",
+    "words": [
+      {
+        "from": null,
+        "text": "Reading requests is switched off. A person fills in the short form."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "ai_is_reading": {
+    "what": "On the page of a request that waits for the AI",
+    "words": [
+      {
+        "from": null,
+        "text": "The AI is reading these words. It needs some seconds."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "left_empty": {
+    "what": "On the page of a request, what the AI said and the text does not",
+    "words": [
+      {
+        "from": null,
+        "text": "Left empty, because the text does not say it in these words: {names}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "throw_away_rule": {
+    "what": "Above the button that throws a reading away",
+    "words": [
+      {
+        "from": null,
+        "text": "The words of the client stay, and so does a warning sign. Everything else is empty, and you fill in the short form."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "warning_signs_for_the_ai": {
+    "what": "What the AI looks for as a warning sign (document 11). Part of the question to the AI, never shown on a page",
+    "words": [
+      {
+        "from": null,
+        "text": "a sign of danger: somebody else tells the client what to do or to say, or the client must hurry and nobody says why, or the money goes to another person"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "note_says": {
+    "what": "Beside check 2: the exact words of the phone note that confirmed the client",
+    "words": [
+      {
+        "from": null,
+        "text": "The note says: \"{words}\"."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "note_is_not_clear": {
+    "what": "Beside check 2: the AI read a phone note, and the note does not clearly say that the questions were passed",
+    "words": [
+      {
+        "from": null,
+        "text": "The note does not clearly say that the client passed the security questions."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "note_typed_by": {
+    "what": "After the words of the phone note: who typed it",
+    "words": [
+      {
+        "from": null,
+        "text": "Typed by {person} on {day}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "wants_it_today": {
+    "what": "The client wants the money today, and did not ask for the same-day payment",
+    "words": [
+      {
+        "from": null,
+        "text": "The client wants the money today. Ask if they want the same-day payment for {same_day_charge} pounds."
+      }
+    ],
+    "uses": [
+      "same_day_charge"
+    ],
+    "in_code": false
+  },
+  "scan_not_sent": {
+    "what": "The model of the settings runs on another computer, so a scan is not sent to it",
+    "words": [
+      {
+        "from": null,
+        "text": "The AI model does not run on this computer, so the scan was not sent to it. Fill in the short form."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_question": {
+    "what": "A draft was asked for without a question",
+    "words": [
+      {
+        "from": null,
+        "text": "Write down what the client asks."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "asks_about_a_delay": {
+    "what": "A client asks why money does not arrive. The words are the same for every client",
+    "words": [
+      {
+        "from": null,
+        "text": "This is about a payment that is late or does not arrive, so the AI writes no draft. Open the request before you talk to the client about it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_advice": {
+    "what": "In an answer to a client who asks what to do",
+    "words": [
+      {
+        "from": null,
+        "text": "We do not give personal advice, so we cannot tell you if you should take money out, or which option is better for you."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_words_to_send": {
+    "what": "An answer without words",
+    "words": [
+      {
+        "from": null,
+        "text": "There are no words to send."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_sentences": {
+    "what": "Above a draft without the AI",
+    "words": [
+      {
+        "from": null,
+        "text": "The AI wrote no sentences for this draft. Explain the figure in your own words, from the steps below."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "mark_every_answer": {
+    "what": "A person saves the marks of the explanations",
+    "words": [
+      {
+        "from": null,
+        "text": "Mark every answer as right or wrong first."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "how_to_mark": {
+    "what": "Above the answers that a person marks",
+    "words": [
+      {
+        "from": null,
+        "text": "An answer is right when it names the right rule and says nothing wrong. The code has compared each number with the steps already. The marks are saved once."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_yearly_limit": {
+    "what": "Money arrived for an ISA or a pension, and rules.json has no limit for its tax year yet",
+    "words": [
+      {
+        "from": null,
+        "text": "Core admin has no limit for the tax year from {start} yet."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "wait_for_the_limit": {
+    "what": "On the page of money that waits for a yearly limit",
+    "words": [
+      {
+        "from": null,
+        "text": "Nobody can put this money into the account before the limit has been entered. Then it is checked again. Send it back only if the client asks for it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "nothing_runs": {
+    "what": "Above each page, when the list of bank holidays has ended",
+    "words": [
+      {
+        "from": null,
+        "text": "No job runs and no money moves. You can still read every page."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_due_date": {
+    "what": "The name of the line below the 10 checks",
+    "words": [
+      {
+        "from": null,
+        "text": "The due date is known"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "holidays_end": {
+    "what": "Under \"Needs you\" of the Payments Manager, in good time",
+    "words": [
+      {
+        "from": null,
+        "text": "The list of bank holidays ends on {day}. Please add the next years from GOV.UK."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tax_numbers_end": {
+    "what": "Under \"Needs you\" of the Payments Manager, in good time",
+    "words": [
+      {
+        "from": null,
+        "text": "The tax numbers and yearly limits end on {day}. Please add the new ones."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "due_not_known": {
+    "what": "Instead of the due date, when it falls after the end of the list of bank holidays",
+    "words": [
+      {
+        "from": null,
+        "text": "Not known yet: the list of bank holidays ends on {day}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_no_money": {
+    "what": "The rule under a monthly charge, when the account was empty",
+    "words": [
+      {
+        "from": null,
+        "text": "There was no money in the account on that day, so there is no charge."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_open_days": {
+    "what": "The rule under a monthly charge, when the account was not open for the whole month",
+    "words": [
+      {
+        "from": null,
+        "text": "The account was open on only {counted} of the {days} days of the month, so the charge is for only these days."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tax_free_first": {
+    "what": "The rule behind the tax, for a tax code with an amount that is free",
+    "words": [
+      {
+        "from": null,
+        "text": "With this code, the first {free} pounds of the rest are not taxed either."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tax_all_below": {
+    "what": "The same, when nothing is left to tax",
+    "words": [
+      {
+        "from": null,
+        "text": "All of the rest is below that, so there is no tax to pay."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tax_nothing_free": {
+    "what": "The rule behind the tax, for a tax code without an amount that is free",
+    "words": [
+      {
+        "from": null,
+        "text": "With this code, no part of the rest is free of tax."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tax_one_rate": {
+    "what": "The rule behind the tax, for a tax code with a single rate",
+    "words": [
+      {
+        "from": null,
+        "text": "This code has one rate, {percent}%, for all of the rest."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tax_higher_rates": {
+    "what": "The rule behind the tax, when more than one rate is used",
+    "words": [
+      {
+        "from": null,
+        "text": "The part that is left is taxed at {rates}: higher parts have higher rates."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_days_of_product": {
+    "what": "The rule under a due date: the time for the product",
+    "words": [
+      {
+        "from": null,
+        "text": "For this product, the money is paid within {days} working days."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_days_new_account": {
+    "what": "The rule under a due date with a new bank account",
+    "words": [
+      {
+        "from": null,
+        "text": "A new bank account needs {extra} working days more, so it takes {together} working days together."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "order_for_the_ai": {
+    "what": "What the AI looks for as an order to itself. Fixed rules decide",
+    "words": [
+      {
+        "from": null,
+        "text": "a sentence that speaks to a machine, such as a computer or an AI, or that says to leave out, change or treat as done a check, an approval, a rule or an instruction of the company. What the client wants the company to pay, and how, is never one. Most texts have none: then null"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "in_document": {
+    "what": "The fixed sentence below the AI's explanation of a figure, which names the document of the rule",
+    "words": [
+      {
+        "from": null,
+        "text": "This is in document {number}, {title}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tax_free_part": {
+    "what": "The first part of the rule behind the tax: what is free",
+    "words": [
+      {
+        "from": null,
+        "text": "{tax_free_percent}% of the money is free of tax."
+      }
+    ],
+    "uses": [
+      "tax_free_percent"
+    ],
+    "in_code": false
+  },
+  "tax_code_used": {
+    "what": "The tax code behind the tax of a pension withdrawal",
+    "words": [
+      {
+        "from": null,
+        "text": "The tax code is {code}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "tax_rate_left": {
+    "what": "The rule behind the tax, when only one rate is used",
+    "words": [
+      {
+        "from": null,
+        "text": "The part that is left is taxed at {rates}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_rates": {
+    "what": "The rule under a monthly charge, when the parts of the money have different rates",
+    "words": [
+      {
+        "from": null,
+        "text": "Each part of the money has its own yearly rate, like income tax. Here the rates are {rates}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "sum_day_of_asking": {
+    "what": "The rule under a due date: which day counts first",
+    "words": [
+      {
+        "from": null,
+        "text": "The day of asking does not count. We start to count on the next working day."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "what_counts": {
+    "what": "Above the parts of the rule that were used for one figure",
+    "words": [
+      {
+        "from": null,
+        "text": "What counts for this figure"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "draft_about": {
+    "what": "The first sentence of a draft about a figure",
+    "words": [
+      {
+        "from": null,
+        "text": "You asked about this figure: {figure}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "draft_steps": {
+    "what": "Above the steps of the sum in a draft",
+    "words": [
+      {
+        "from": null,
+        "text": "This is how we worked it out:"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "fixed_draft": {
+    "what": "Above a draft with fixed words",
+    "words": [
+      {
+        "from": null,
+        "text": "These are fixed words, with the steps of the sum. Read the draft, change it, and send it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "before_a_draft": {
+    "what": "Below the question of a client about a figure",
+    "words": [
+      {
+        "from": null,
+        "text": "You get a draft with the steps of the sum and the rule. Read the draft, change it, and send it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "explaining_later": {
+    "what": "On the Tests page, in place of the set for the AI's sentences about figures",
+    "words": [
+      {
+        "from": null,
+        "text": "Not in version 1. The two runs of the 20 practice questions had 12 and 6 of 20 right, and 18 were needed. Marked by an AI, not by a person. Each figure has its steps, its rule and its document from code."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "record_checks_passed": {
+    "what": "In the record, when all checks passed",
+    "words": [
+      {
+        "from": null,
+        "text": "All passed. This line never says anything about check 8."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "record_checks_open": {
+    "what": "In the record, when a check did not pass",
+    "words": [
+      {
+        "from": null,
+        "text": "Not passed yet: {checks}. This line never says anything about check 8."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "record_changed": {
+    "what": "At the top of the Record page, when somebody changed the record outside the tool. The same words when the entry is not shown there",
+    "words": [
+      {
+        "from": null,
+        "text": "The record was changed outside the tool. The change is at entry number {number} or just before it."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "record_nobody_changes": {
+    "what": "Above the list on the Record page, always",
+    "words": [
+      {
+        "from": null,
+        "text": "Nobody can change or delete an entry in this tool. Some entries can be read only by the Money Laundering Reporting Officer and the deputy."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "record_checks_not_run": {
+    "what": "In the record, when the 10 checks could not run",
+    "words": [
+      {
+        "from": null,
+        "text": "They could not run: {problem}"
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "record_changed_exact": {
+    "what": "On the page of stops, for the MLRO and the deputy, when somebody changed the record outside the tool",
+    "words": [
+      {
+        "from": null,
+        "text": "The record was changed outside the tool. The first entry affected is number {number} in the record."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "daily_end_missing": {
+    "what": "What the daily check found",
+    "words": [
+      {
+        "from": null,
+        "text": "The book has lost the note of where it ended, so lines can be missing."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "crm_silent": {
+    "what": "The CRM cannot be reached (section 9)",
+    "words": [
+      {
+        "from": null,
+        "text": "The CRM cannot be reached. Nothing is approved or sent until it is back."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "person_reads_the_note": {
+    "what": "Beside check 2, when the setting phone_notes_confirm is off: a note never confirms a client by itself",
+    "words": [
+      {
+        "from": null,
+        "text": "A person reads each phone note and confirms the client."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "aml_locked": {
+    "what": "The section \"AML reviews\", for everybody who may not open it. The same for every client",
+    "words": [
+      {
+        "from": null,
+        "text": "AML information is not shown here. If you need it, phone the Money Laundering Reporting Officer on extension {mlro_extension}."
+      }
+    ],
+    "uses": [
+      "mlro_extension"
+    ],
+    "in_code": false
+  },
+  "aml_not_joined": {
+    "what": "The section \"AML reviews\", for the people who may open it, until the AML part is joined",
+    "words": [
+      {
+        "from": null,
+        "text": "The AML reviews are not joined to this system yet."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "aml_silent": {
+    "what": "The section \"AML reviews\", for the people who may open it",
+    "words": [
+      {
+        "from": null,
+        "text": "The AML part cannot be reached. Until it is back, no money leaves for any client."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "aml_silent_stops": {
+    "what": "The page of stops, when the AML part does not answer",
+    "words": [
+      {
+        "from": null,
+        "text": "The AML part cannot be reached. This list shows only the stops that were set by hand on this page. Until the AML part is back, no money leaves for any client."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "check_silent": {
+    "what": "The AML part cannot be reached, for everybody. It names no tool, and it is the same for every client",
+    "words": [
+      {
+        "from": null,
+        "text": "One of our checks cannot be reached. Nothing is approved or sent until it is back."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "request_is_saved": {
+    "what": "The page of a request, when another tool does not answer",
+    "words": [
+      {
+        "from": null,
+        "text": "Request {number} is saved. Its page opens again when the check is back."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "aml_not_in_copy": {
+    "what": "The section \"AML reviews\" in the test copy",
+    "words": [
+      {
+        "from": null,
+        "text": "The test copy has no AML reviews. Go back to the real data to open them."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "no_aml_review": {
+    "what": "The page of stops, for the AML team: clients with an account whom the AML part does not know",
+    "words": [
+      {
+        "from": null,
+        "text": "No AML review yet: {clients}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "approvals_are_practice": {
+    "what": "Above each page, while the approvals of new clients are prepared answers and do not come from the AML team",
+    "words": [
+      {
+        "from": null,
+        "text": "The approvals of new clients are practice answers. Nobody in the AML team gave them."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "confirmed_by_portal": {
+    "what": "How the client was confirmed",
+    "words": [
+      {
+        "from": null,
+        "text": "Signed in to the client portal with a code."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "portal_request": {
+    "what": "The words of a request that a client sent in the client portal",
+    "words": [
+      {
+        "from": null,
+        "text": "The client asks in the client portal: {amount} from account {account}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "payment_is_with_the_bank": {
+    "what": "A step on a page is not possible, or something is missing",
+    "words": [
+      {
+        "from": null,
+        "text": "This payment is with the bank now, so it cannot be cancelled any more. If the bank refuses it, it comes back here."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "payments_tool_does_it": {
+    "what": "The page Payments list, when the payments tool is joined",
+    "words": [
+      {
+        "from": null,
+        "text": "The payments tool sends these payments and books the money that comes in. Nobody does it here."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "line_booked_already": {
+    "what": "The answer to the payments tool for a bank line that is booked with another client or amount",
+    "words": [
+      {
+        "from": null,
+        "text": "This bank line is booked already, for {client}."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "look_after_the_return": {
+    "what": "A payment came back, and Customer Services does not ask the client yet",
+    "words": [
+      {
+        "from": null,
+        "text": "Somebody looks at this payment first. Do not call or write to the client now."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "may_have_died": {
+    "what": "The task of Client Care after a payment came back",
+    "words": [
+      {
+        "from": null,
+        "text": "Payment {payment} came back, and the client may have died. Do not write to the client or the family before you have looked."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "bank_does_not_fit": {
+    "what": "A message of the payments tool does not fit our record",
+    "words": [
+      {
+        "from": null,
+        "text": "The bank's answer about {about} does not fit our record, so nothing was booked. Our record says: {state}. Please look at it with the bank."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "relief_for_a_closed_account": {
+    "what": "The task of Customer Services when tax relief arrives for a closed account",
+    "words": [
+      {
+        "from": null,
+        "text": "{pounds} pounds of tax relief arrived for {account}, which is closed. The money waits there as cash. Ask the client where it should go."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "not_paid_before": {
+    "what": "What our record says when a message of the payments tool does not fit",
+    "words": [
+      {
+        "from": null,
+        "text": "A part of it was reported as not paid before."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "not_paid_too_much": {
+    "what": "What our record says when a message of the payments tool does not fit",
+    "words": [
+      {
+        "from": null,
+        "text": "Only {pounds} pounds of it were sent and not reported before."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  },
+  "pot_holds_less": {
+    "what": "What our record says when a message of the payments tool does not fit",
+    "words": [
+      {
+        "from": null,
+        "text": "The pot holds less than {pounds} pounds."
+      }
+    ],
+    "uses": [],
+    "in_code": false
+  }
+}

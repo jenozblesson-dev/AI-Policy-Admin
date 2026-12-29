@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+# The accounts, clients and record of the running app
+app-data/

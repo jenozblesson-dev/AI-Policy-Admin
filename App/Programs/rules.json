@@ -1,0 +1,611 @@
+{
+  "tool": "6 Core admin",
+  "rules_version": "core-admin-1.32",
+  "documents": {"02": "9", "05": "7", "06": "4", "07": "6", "09": "6", "11": "4", "13": "8", "15": "4", "23": "1"},
+  "document_names": {
+    "02": "Teams and who does what",
+    "05": "Personal pension guide",
+    "06": "Stocks and shares ISA guide",
+    "07": "Fees and charges",
+    "09": "Taking on a new client",
+    "11": "Withdrawals procedure",
+    "13": "Complaints procedure",
+    "15": "Service standards",
+    "23": "Workshop notes withdrawal limit"
+  },
+  "rules": {
+    "days_isa": {
+      "what": "Time to pay an ISA withdrawal",
+      "unit": "working days",
+      "counts_by": "the day on which the client asked",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 3}],
+      "cites": [
+        {"document": "15", "section": "Standards", "line": "Pay an ISA withdrawal | 3 working days"},
+        {"document": "11", "section": "How long it takes", "line": "Stocks and Shares ISA | 3 working days"}
+      ]
+    },
+    "days_investment": {
+      "what": "Time to pay an Investment Account withdrawal",
+      "unit": "working days",
+      "counts_by": "the day on which the client asked",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 5}],
+      "cites": [
+        {"document": "15", "section": "Standards", "line": "Pay an Investment Account withdrawal | 5 working days"},
+        {"document": "11", "section": "How long it takes", "line": "Investment Account | 5 working days"}
+      ]
+    },
+    "days_pension": {
+      "what": "Time to pay a pension withdrawal",
+      "unit": "working days",
+      "counts_by": "the day on which the client asked",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 10}],
+      "cites": [
+        {"document": "15", "section": "Standards", "line": "Pay a pension withdrawal | 10 working days"},
+        {"document": "11", "section": "How long it takes", "line": "Personal Pension | 10 working days"}
+      ]
+    },
+    "extra_days_new_bank_account": {
+      "what": "Extra time for a new bank account",
+      "unit": "working days",
+      "counts_by": "the day of the call back",
+      "may_change": "yes",
+      "weaker_when": "lower",
+      "values": [{"from": null, "value": 3}],
+      "cites": [{"document": "11", "section": "If the bank details are new or have changed", "line": "Wait 3 working days before you pay."}]
+    },
+    "same_day_payment_approved_before": {
+      "what": "A same-day payment must be approved before",
+      "unit": "time",
+      "counts_by": "the day of the last approval",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": "13:00"}],
+      "cites": [{"document": "11", "section": "How long it takes", "line": "This works only if the request is approved before 13:00."}]
+    },
+    "second_approval_above": {
+      "what": "Above this amount a withdrawal needs a second approval",
+      "unit": "pounds",
+      "counts_by": "the day on which the client asked",
+      "may_change": "yes",
+      "weaker_when": "higher",
+      "values": [{"from": null, "value": 50000}, {"from": "2026-12-01", "value": 25000}],
+      "cites": [
+        {"document": "23", "section": "Decisions", "line": "From 1 December 2026, every withdrawal above 25,000 pounds needs a second approval."},
+        {
+          "document": "11",
+          "section": "Approval limits",
+          "line": "Above 50,000 pounds | Customer Services team leader, then a second approval from the Payments Manager"
+        }
+      ]
+    },
+    "second_approval_waits": {
+      "what": "A request that waits longer than this for the second approval is shown to the Head of Customer Services",
+      "unit": "working days",
+      "counts_by": "the day of the first approval",
+      "may_change": "yes",
+      "weaker_when": "higher",
+      "values": [{"from": null, "value": 1}],
+      "cites": [
+        {
+          "document": "Program rules",
+          "section": "Requirements",
+          "line": "A request that waits more than 1 working day for the second approval is shown to the Head of Customer Services."
+        }
+      ]
+    },
+    "earliest_pension_age": {
+      "what": "The earliest age for taking money from a pension",
+      "unit": "years old",
+      "counts_by": "the day on which it is checked, last at the approval",
+      "may_change": "yes",
+      "weaker_when": "lower",
+      "values": [{"from": null, "value": 55}, {"from": "2028-04-06", "value": 57}],
+      "cites": [{"document": "05", "section": "Taking money out", "line": "The earliest age is 55. It rises to 57 on 6 April 2028."}]
+    },
+    "products_for": {
+      "what": "Which product each client type can hold",
+      "unit": "products",
+      "counts_by": "the day on which it is checked",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [
+        {
+          "from": null,
+          "value": {
+            "Individual": ["Personal Pension", "Stocks and Shares ISA", "Investment Account"],
+            "Joint clients": ["Investment Account"],
+            "Company": ["Investment Account"],
+            "Trust": ["Investment Account"]
+          }
+        }
+      ],
+      "cites": [
+        {
+          "document": "09",
+          "section": "Which product can each client type hold?",
+          "line": "Client type | Personal Pension | Stocks and Shares ISA | Investment Account"
+        },
+        {"document": "09", "section": "Which product can each client type hold?", "line": "Individual | Yes | Yes | Yes"},
+        {"document": "09", "section": "Which product can each client type hold?", "line": "Joint clients | No | No | Yes"},
+        {"document": "09", "section": "Which product can each client type hold?", "line": "Company | No | No | Yes"},
+        {"document": "09", "section": "Which product can each client type hold?", "line": "Trust | No | No | Yes"}
+      ]
+    },
+    "same_amount_within_working_days": {
+      "what": "The same amount asked for again within this time is a question for a person",
+      "unit": "working days",
+      "counts_by": "the day on which the client asked",
+      "may_change": "yes",
+      "weaker_when": "lower",
+      "values": [{"from": null, "value": 5}],
+      "cites": [
+        {
+          "document": "Program rules",
+          "section": "Step 2. The 10 checks",
+          "line": "The same client did not ask for the same amount in the last 5 working days, unless a person said \"this is a second one\""
+        }
+      ]
+    },
+    "tax_free_percent": {
+      "what": "The part of a pension withdrawal that is free of tax",
+      "unit": "percent",
+      "counts_by": "the day of booking",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 25}],
+      "cites": [{"document": "05", "section": "Taking money out", "line": "Usually up to 25% can be taken tax free."}]
+    },
+    "income_tax_for_one_month": {
+      "what": "Income tax for one month: how many pounds are taxed at which rate, and the single rate of some tax codes",
+      "unit": "table of a tax year",
+      "counts_by": "the day of booking",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [
+        {"from": "2026-04-06", "value": {"bands": [["3141.67", 20], ["7286.67", 40], [null, 45]], "single_rates": {"BR": 20, "D0": 40, "D1": 45}}},
+        {"from": "2027-04-06", "value": null}
+      ],
+      "cites": [
+        {
+          "document": "https://www.gov.uk/income-tax-rates",
+          "section": "Your tax-free Personal Allowance",
+          "line": "Basic rate | £12,571 to £50,270 | 20%"
+        },
+        {
+          "document": "https://www.gov.uk/income-tax-rates",
+          "section": "Your tax-free Personal Allowance",
+          "line": "Higher rate | £50,271 to £125,140 | 40%"
+        },
+        {
+          "document": "https://www.gov.uk/income-tax-rates",
+          "section": "Your tax-free Personal Allowance",
+          "line": "Additional rate | over £125,140 | 45%"
+        }
+      ]
+    },
+    "emergency_tax_code": {
+      "what": "The tax code when HMRC has not sent one yet",
+      "unit": "tax code",
+      "counts_by": "the day of booking",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": "2026-04-06", "value": "1257L"}, {"from": "2027-04-06", "value": null}],
+      "cites": [
+        {
+          "document": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+          "section": "Emergency tax codes",
+          "line": "1257L M1"
+        },
+        {
+          "document": "https://gov.uk/hmrc-internal-manuals/paye-manual/paye76170",
+          "section": "PAYE76170",
+          "line": "will use the emergency tax code on a month 1 basis against the first payment"
+        }
+      ]
+    },
+    "statement_within_days": {
+      "what": "Time to send the statement after a first pension withdrawal. The day itself counts",
+      "unit": "days",
+      "counts_by": "the day on which the money was sent",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 31}],
+      "cites": [
+        {
+          "document": "https://www.gov.uk/hmrc-internal-manuals/pensions-tax-manual/ptm166200",
+          "section": "PTM166200",
+          "line": "The scheme administrator must give the member a flexible access statement within 31 days"
+        }
+      ]
+    },
+    "yearly_charge": {
+      "what": "The yearly charge: each part of the money up to an amount, and its rate in percent",
+      "unit": "table of rates",
+      "counts_by": "the day of the value that the charge is worked out from",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [
+        {
+          "from": null,
+          "value": {
+            "Personal Pension": [[100000, "0.45"], [500000, "0.35"], [null, "0.20"]],
+            "Stocks and Shares ISA": [[100000, "0.45"], [500000, "0.35"], [null, "0.20"]],
+            "Investment Account": [[100000, "0.40"], [500000, "0.30"], [null, "0.15"]]
+          }
+        }
+      ],
+      "cites": [
+        {"document": "07", "section": "Yearly charge", "line": "First 100,000 | 0 | 100,000 | 0.45% | 0.45% | 0.40%"},
+        {"document": "07", "section": "Yearly charge", "line": "100,000 to 500,000 | 100,000 | 500,000 | 0.35% | 0.35% | 0.30%"},
+        {"document": "07", "section": "Yearly charge", "line": "Above 500,000 | 500,000 | No limit | 0.20% | 0.20% | 0.15%"}
+      ]
+    },
+    "same_day_charge": {
+      "what": "Charge for a same-day payment",
+      "unit": "pounds",
+      "counts_by": "the day of the payment",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 25}],
+      "cites": [
+        {"document": "07", "section": "Other charges", "line": "Same-day payment | 25 | Each time, if the client asks for it"},
+        {"document": "11", "section": "How long it takes", "line": "A client can pay 25 pounds for a same-day payment."}
+      ]
+    },
+    "company_opening": {
+      "what": "Charge for opening an Investment Account for a company or trust",
+      "unit": "pounds",
+      "counts_by": "the day on which the tool prepares the charge",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 150}],
+      "cites": [
+        {
+          "document": "07",
+          "section": "Other charges",
+          "line": "Opening an Investment Account for a company or trust | 150 | Once, when the account opens"
+        }
+      ]
+    },
+    "paper_statements": {
+      "what": "Charge for paper statements",
+      "unit": "pounds",
+      "counts_by": "the day on which the tool prepares the charge",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 10}],
+      "cites": [
+        {
+          "document": "07",
+          "section": "Other charges",
+          "line": "Paper statements | 10 | Each year, unless the client needs them for accessibility reasons. Then they are free"
+        }
+      ]
+    },
+    "old_statement": {
+      "what": "Charge for a copy of an old statement",
+      "unit": "pounds",
+      "counts_by": "the day on which the tool prepares the charge",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 5}],
+      "cites": [{"document": "07", "section": "Other charges", "line": "Copy of an old statement | 5 | Each statement more than 6 years old"}]
+    },
+    "old_statement_after": {
+      "what": "A copy of a statement has a charge when the statement is older than this",
+      "unit": "years",
+      "counts_by": "the day on which the tool prepares the charge",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 6}],
+      "cites": [{"document": "07", "section": "Other charges", "line": "Copy of an old statement | 5 | Each statement more than 6 years old"}]
+    },
+    "charge_moved_percent": {
+      "what": "A charge that changed by more than this since the last month is shown",
+      "unit": "percent",
+      "counts_by": "the day of the run",
+      "may_change": "yes",
+      "weaker_when": "higher",
+      "values": [{"from": null, "value": 20}],
+      "cites": [{"document": "Program rules", "section": "The monthly charge", "line": "each account whose charge changed by more than 20%"}]
+    },
+    "same_charge_within": {
+      "what": "The same one-off charge again within this time could be a mistake",
+      "unit": "days",
+      "counts_by": "the day of the second charge",
+      "may_change": "yes",
+      "weaker_when": "lower",
+      "values": [{"from": null, "value": 30}],
+      "cites": [{"document": "Program rules", "section": "Mistakes that find themselves", "line": "The same one-off charge twice within 30 days"}]
+    },
+    "correction_leader_up_to": {
+      "what": "The Customer Services team leader approves a correction up to this amount",
+      "unit": "pounds",
+      "counts_by": "the day of the approval",
+      "may_change": "yes",
+      "weaker_when": "higher",
+      "values": [{"from": null, "value": 250}],
+      "cites": [{"document": "13", "section": "Who can offer money", "line": "Up to 250 pounds | Customer Services team leader"}]
+    },
+    "correction_head_up_to": {
+      "what": "The Head of Customer Services alone approves a correction up to this amount",
+      "unit": "pounds",
+      "counts_by": "the day of the approval",
+      "may_change": "yes",
+      "weaker_when": "higher",
+      "values": [{"from": null, "value": 2500}],
+      "cites": [
+        {"document": "13", "section": "Who can offer money", "line": "251 to 2,500 pounds | Head of Customer Services"},
+        {
+          "document": "13",
+          "section": "Who can offer money",
+          "line": "More than 2,500 pounds | Head of Customer Services and Head of Compliance together"
+        }
+      ]
+    },
+    "isa_year": {
+      "what": "The most that a client can pay into an ISA in a tax year",
+      "unit": "pounds",
+      "counts_by": "the day on which the money arrived",
+      "may_change": "yes",
+      "weaker_when": "higher",
+      "values": [{"from": "2026-04-06", "value": 20000}, {"from": "2027-04-06", "value": null}],
+      "cites": [{"document": "06", "section": "How much can be paid in", "line": "Most in the 2026 to 2027 tax year, across all adult ISAs 20,000 pounds"}]
+    },
+    "pension_year": {
+      "what": "The yearly allowance for pension payments, with the tax relief",
+      "unit": "pounds",
+      "counts_by": "the day on which the money arrived",
+      "may_change": "yes",
+      "weaker_when": "higher",
+      "values": [{"from": "2026-04-06", "value": 60000}, {"from": "2027-04-06", "value": null}],
+      "cites": [{"document": "05", "section": "Paying in", "line": "Yearly allowance, 2026 to 2027 60,000 pounds, including tax relief and employer payments"}]
+    },
+    "yearly_allowance_after_first_withdrawal": {
+      "what": "The lower yearly allowance after the first pension withdrawal",
+      "unit": "pounds",
+      "counts_by": "the day on which the money arrived",
+      "may_change": "yes",
+      "weaker_when": "higher",
+      "values": [{"from": null, "value": 10000}],
+      "cites": [{"document": "05", "section": "Paying in", "line": "Lower allowance after taking flexible income 10,000 pounds"}]
+    },
+    "smallest_payments": {
+      "what": "The smallest payment into each product",
+      "unit": "pounds",
+      "counts_by": "the day on which the money arrived",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [
+        {
+          "from": null,
+          "value": {
+            "Personal Pension": {"monthly": 50, "single": 1000},
+            "Stocks and Shares ISA": {"monthly": 25, "single": 500},
+            "Investment Account": {"first": 1000}
+          }
+        }
+      ],
+      "cites": [
+        {"document": "05", "section": "Paying in", "line": "Smallest monthly payment 50 pounds"},
+        {"document": "05", "section": "Paying in", "line": "Smallest single payment 1,000 pounds"},
+        {"document": "06", "section": "How much can be paid in", "line": "Smallest monthly payment 25 pounds"},
+        {"document": "06", "section": "How much can be paid in", "line": "Smallest single payment 500 pounds"},
+        {
+          "document": "09",
+          "section": "Which product can each client type hold?",
+          "line": "The smallest first payment into an Investment Account is 1,000 pounds."
+        }
+      ]
+    },
+    "relief_percent": {
+      "what": "Tax relief that we claim for a pension payment, in percent of the money that goes into the pension",
+      "unit": "percent",
+      "counts_by": "the day on which the money arrived",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 20}],
+      "cites": [{"document": "05", "section": "Paying in", "line": "Tax relief we claim 20%. A client pays 80 pounds and 100 pounds goes into the pension"}]
+    },
+    "bank_holidays_england": {
+      "what": "Bank holidays in England and Wales, one list for each year",
+      "unit": "dates",
+      "counts_by": "the day itself",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [
+        {
+          "from": "2026-01-01",
+          "value": ["2026-01-01", "2026-04-03", "2026-04-06", "2026-05-04", "2026-05-25", "2026-08-31", "2026-12-25", "2026-12-28"]
+        },
+        {
+          "from": "2027-01-01",
+          "value": ["2027-01-01", "2027-03-26", "2027-03-29", "2027-05-03", "2027-05-31", "2027-08-30", "2027-12-27", "2027-12-28"]
+        },
+        {
+          "from": "2028-01-01",
+          "value": ["2028-01-03", "2028-04-14", "2028-04-17", "2028-05-01", "2028-05-29", "2028-08-28", "2028-12-25", "2028-12-26"]
+        },
+        {
+          "from": "2029-01-01",
+          "value": ["2029-01-01", "2029-03-30", "2029-04-02", "2029-05-07", "2029-05-28", "2029-08-27", "2029-12-25", "2029-12-26"]
+        },
+        {"from": "2030-01-01", "value": null}
+      ],
+      "cites": [{"document": "https://www.gov.uk/bank-holidays", "section": "England and Wales", "line": "Upcoming bank holidays in England and Wales"}]
+    },
+    "holidays_told_before": {
+      "what": "How long before the list of bank holidays ends the Payments Manager is told",
+      "unit": "months",
+      "counts_by": "the day on which the page is opened",
+      "may_change": "yes",
+      "weaker_when": "lower",
+      "values": [{"from": null, "value": 6}],
+      "cites": [{"document": "Program rules", "section": "The rules file and the texts file", "line": "6 months before the bank holidays end, and 2 months before the tax numbers and yearly limits end"}]
+    },
+    "tax_year_told_before": {
+      "what": "How long before the numbers of a tax year end the Payments Manager is told",
+      "unit": "months",
+      "counts_by": "the day on which the page is opened",
+      "may_change": "yes",
+      "weaker_when": "lower",
+      "values": [{"from": null, "value": 2}],
+      "cites": [{"document": "Program rules", "section": "The rules file and the texts file", "line": "6 months before the bank holidays end, and 2 months before the tax numbers and yearly limits end"}]
+    },
+    "biggest_price_move_percent": {
+      "what": "A price that moved by more than this in a day is not used",
+      "unit": "percent",
+      "counts_by": "the day of the price",
+      "may_change": "yes",
+      "weaker_when": "higher",
+      "values": [{"from": null, "value": 10}],
+      "cites": [
+        {
+          "document": "Program rules",
+          "section": "Accounts, units and prices",
+          "line": "If it moved by more than 10% from the day before, or is missing, the tool uses no price, moves no money, and tells the Payments Manager."
+        }
+      ]
+    },
+    "price_time": {
+      "what": "The new prices are loaded at",
+      "unit": "time",
+      "counts_by": "the day of the price",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": "07:00"}],
+      "cites": [
+        {
+          "document": "Program rules",
+          "section": "Accounts, units and prices",
+          "line": "A new price is loaded at 07:00 on each working day and counts for the whole day."
+        }
+      ]
+    },
+    "daily_check_time": {
+      "what": "The money book is checked at",
+      "unit": "time",
+      "counts_by": "the day of the check",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": "07:30"}],
+      "cites": [
+        {
+          "document": "Program rules",
+          "section": "The money book",
+          "line": "At 07:30 on each working day, and after each run of charges, code checks six things."
+        }
+      ]
+    },
+    "mlro_extension": {
+      "what": "The extension of the Money Laundering Reporting Officer (MLRO)",
+      "unit": "extension",
+      "counts_by": "the day on which the text is shown",
+      "may_change": "yes",
+      "weaker_when": null,
+      "values": [{"from": null, "value": 4310}],
+      "cites": [
+        {
+          "document": "02",
+          "section": "Who to ask",
+          "line": "A suspicion of money laundering | Money Laundering Reporting Officer (MLRO) | Extension 4310. Do not use email"
+        }
+      ]
+    },
+    "contact_details_new_for_days": {
+      "what": "Contact details that were changed within this time are not trusted yet",
+      "unit": "days",
+      "counts_by": "the day on which it is checked",
+      "may_change": "never",
+      "weaker_when": "lower",
+      "values": [{"from": null, "value": 30}],
+      "cites": [
+        {
+          "document": "Program rules",
+          "section": "Step 3. A new bank account",
+          "line": "If the phone number itself was changed in the last 30 days, the team leader makes the call."
+        }
+      ]
+    },
+    "second_check_every": {
+      "what": "After the first message that the tool sends alone, every message with this number gets a second check",
+      "unit": "messages",
+      "counts_by": "the day of the message",
+      "may_change": "never",
+      "weaker_when": "higher",
+      "values": [{"from": null, "value": 5}],
+      "cites": [
+        {
+          "document": "Program rules",
+          "section": "What runs alone, and what needs a person",
+          "line": "The first message that the tool sends alone, and then every fifth one, gets a second check by the team leader within 2 working days."
+        }
+      ]
+    },
+    "second_check_within": {
+      "what": "Time for the second check of a message",
+      "unit": "working days",
+      "counts_by": "the day of the message",
+      "may_change": "never",
+      "weaker_when": "higher",
+      "values": [{"from": null, "value": 2}],
+      "cites": [
+        {
+          "document": "Program rules",
+          "section": "What runs alone, and what needs a person",
+          "line": "The first message that the tool sends alone, and then every fifth one, gets a second check by the team leader within 2 working days."
+        }
+      ]
+    },
+    "approvers": {
+      "what": "Who approves a withdrawal",
+      "unit": "roles",
+      "counts_by": "the day of the click",
+      "may_change": "never",
+      "weaker_when": null,
+      "values": [{"from": null, "value": {"first": "Customer Services team leader", "instead": "Head of Customer Services", "second": "Payments Manager"}}],
+      "cites": [
+        {"document": "11", "section": "Approval limits", "line": "Up to 50,000 pounds | Customer Services team leader"},
+        {"document": "11", "section": "Approval limits", "line": "The two approvals must come from two different people."},
+        {"document": "23", "section": "Decisions", "line": "The second approver is still the Payments Manager."},
+        {
+          "document": "Program rules",
+          "section": "Step 6. Approve",
+          "line": "If the team leader did it, or is away, the Head of Customer Services gives the first approval."
+        }
+      ]
+    },
+    "correction_approvers": {
+      "what": "Who approves a correction",
+      "unit": "roles",
+      "counts_by": "the day of the click",
+      "may_change": "never",
+      "weaker_when": null,
+      "values": [
+        {
+          "from": null,
+          "value": {
+            "up to the first limit": ["Customer Services team leader"],
+            "up to the second limit": ["Head of Customer Services"],
+            "above": ["Head of Customer Services", "Head of Compliance"]
+          }
+        }
+      ],
+      "cites": [
+        {"document": "13", "section": "Who can offer money", "line": "Up to 250 pounds | Customer Services team leader"},
+        {"document": "13", "section": "Who can offer money", "line": "251 to 2,500 pounds | Head of Customer Services"},
+        {
+          "document": "13",
+          "section": "Who can offer money",
+          "line": "More than 2,500 pounds | Head of Customer Services and Head of Compliance together"
+        }
+      ]
+    }
+  }
+}

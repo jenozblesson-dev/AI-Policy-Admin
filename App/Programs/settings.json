@@ -1,0 +1,12 @@
+{
+  "about": "The settings of policy admin. No page can change them.",
+  "ai_sentences": "off",
+  "aml_reviews": "on",
+  "aml_folder": "../AML reviews",
+  "aml_python": "",
+  "crm_link": "off",
+  "new_clients": "off",
+  "payments_link": "off",
+  "phone_notes_confirm": "off",
+  "portal_inbox": ""
+}

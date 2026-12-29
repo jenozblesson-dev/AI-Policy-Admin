@@ -1,0 +1,2 @@
+# Only for the code tests, on top of the requirements.txt of the app. The app itself does not need it
+httpx2==2.13.1

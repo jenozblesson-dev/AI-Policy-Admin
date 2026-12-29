@@ -1,0 +1,5 @@
+{
+  "about": "Stands in for the settings.json of the CRM until that file is here. Then the CRM's file is read, and this one is not used any more.",
+  "model": "gemma4:e4b",
+  "address": "http://127.0.0.1:11434"
+}

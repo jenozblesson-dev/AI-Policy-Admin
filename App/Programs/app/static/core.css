@@ -1,0 +1,22 @@
+/* What only policy admin has, on top of base.css and staff.css, which are the same files in every staff tool. Nothing here comes from the internet. */
+.find input{text-overflow:ellipsis}input:focus-within{outline:3px solid var(--focus);outline-offset:2px}main form{margin-bottom:.9rem}h1:first-child+.pair{margin-top:.2rem}
+/* The green panel with what belongs beside it, such as the steps of a request */
+.pair{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.5rem 3rem;align-items:center;margin-bottom:1.8rem}.pair>*{margin:0!important}.pair h2:first-child{margin-top:0}.green .over{line-height:1.3;letter-spacing:0;margin:0 0 .3rem}.green :is(h1,h2).over{font-size:1.15rem;font-weight:700}.green p:not(.over,.main){margin-bottom:.3rem}.pair .why{margin-top:.7rem}
+.strip{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;align-items:center}.strip form{margin:0}
+/* Forms */
+.small{max-width:36rem}.small label{display:block;margin-bottom:.9rem}.small label input,.small label select,.small label textarea,.bar label select{display:block;width:100%;margin-top:.2rem;font-weight:400}
+.bar{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:end;padding:1.1rem 1.3rem;background:var(--mist);border-radius:var(--big)}.bar label{max-width:100%}.bar label input{display:block;margin-top:.2rem}.bar label.tick{padding-bottom:.55rem}
+.small label.tick,.tick{font-weight:400;display:block}.small label.tick input,.bar label.tick input,.tick input{display:inline-block;width:auto;min-height:0;margin:0 .4rem 0 0;transform:scale(1.2);accent-color:var(--main)}
+fieldset{border:1px solid var(--line);border-radius:var(--r);margin:0 0 1rem;padding:.6rem 1rem}legend{font-weight:700;padding:0 .3rem}.answer{max-width:60rem}.answer label{display:block}.answer textarea{width:100%;margin-top:.2rem}
+/* Lists. A button in a row is quiet */
+.nowrap{white-space:nowrap}.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td form{margin:0 0 .4rem}td button{white-space:nowrap;background:#fff;color:var(--main)}td button:hover{background:var(--mist)}.side{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;align-items:end}main ul:not(.rows) li{padding:.2rem 0}
+.message{border:1px solid var(--warn);border-radius:var(--r);background:var(--warn-soft);padding:.7rem 1rem;max-width:60rem;font-weight:600}
+.facts{display:grid;grid-template-columns:14rem minmax(0,1fr);max-width:60rem;margin:0 0 1rem}.facts dt,.facts dd{margin:0;padding:.45rem .6rem .45rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.facts dt{color:var(--soft)}.facts dd{font-weight:600}.facts dd :is(table,p,a,summary,ul){font-weight:400}.facts dd strong{font-weight:700}.pair .facts,.two .facts{grid-template-columns:9.5rem minmax(0,1fr)}
+.why{margin:.2rem 0 .5rem;max-width:60rem}.why summary{cursor:pointer;color:var(--main);display:inline-block;text-decoration:underline;padding:.15rem 0}.why table{margin:.4rem 0}dd .why{margin:0}
+.two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:0 2.8rem}.two h2:first-child{margin-top:.6rem}
+blockquote,.ai{margin:0 0 1rem;padding:.8rem 1rem;background:var(--mist);border-radius:var(--r);overflow-wrap:anywhere;white-space:pre-line}.ai{max-width:60rem;margin:.4rem 0;white-space:normal}
+.mark{white-space:nowrap;font-weight:600}.mark:before{display:inline-block;width:1.3rem}.mark.yes:before{content:"\2713"}.mark.no:before{content:"\2717"}.mark.wait:before{content:"?"}.mark.no{color:#a32017}.mark.yes{color:var(--main)}
+@media(max-width:900px){.two,.pair{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.facts,.pair .facts,.two .facts{grid-template-columns:minmax(0,1fr)}.facts dt{border:0;padding-bottom:0}.stack .n{text-align:left;white-space:normal}}
+/* A report on paper, or saved as a PDF: no menu, and every column of a wide list is there */
+@media print{.skip,.screen,footer,.strip{display:none}main{padding:0}.desk{padding:0;max-width:none}.wide{overflow:visible;border:0}table.list{font-size:8.5pt}table.list td code{overflow-wrap:anywhere}thead{display:table-header-group}tr{break-inside:avoid}@page{size:A4 landscape;margin:12mm}}
