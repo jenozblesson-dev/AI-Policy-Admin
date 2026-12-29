@@ -2,6 +2,8 @@
 
 **A policy admin system for a pensions and investments company. An AI model reads clients' requests and prepares anti-money laundering (AML) reviews. Fixed rules do every sum, and a person approves every payment.**
 
+Part of [my portfolio](https://jenozblesson-dev.github.io/#policy-admin) of AML and AI projects.
+
 ![The home page of the team leader, with the first thing to do at the top](screenshots/home-page.png)
 
 > This is a personal project. The company, Fernhaven Wealth, and its staff, clients and papers are made up. The AI makes mistakes, so check what it prepares. It is not financial or legal advice.
