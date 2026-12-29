@@ -56,6 +56,27 @@ These are practice runs with made-up data. The AI read 15 of 30 practice request
 | **Built with** | Python, FastAPI, SQLite and plain web pages |
 | **Runs on** | A Windows laptop, with Ollama. No paid service, and no internet after the first download |
 
+## Part of one company
+
+This app is one of six for the same made-up company, Fernhaven Wealth. Five of them pass news to each other, with the CRM in the middle.
+
+![The apps in order: a new client applies in the CRM, Policy admin opens the account, Payments matches the money, the client signs in to the Client portal, the Complaints agent handles a complaint, and the CRM shows the news from all of them](screenshots/apps-together.png)
+
+When a client asks to take money out in the portal, Policy admin handles the request and Payments sends the money.
+
+All five run together on my laptop. This download runs on its own, and practice data takes the place of the other apps.
+
+## My other projects
+
+| Project | What it does |
+| --- | --- |
+| [Company assistant](https://github.com/jenozblesson-dev/AI-RAG-Assistant) | Answers staff questions from the company's documents, and shows the source |
+| [CRM](https://github.com/jenozblesson-dev/AI-CRM) | Keeps one record for each client, reads papers and takes on new clients |
+| [Payments](https://github.com/jenozblesson-dev/AI-Payments) | Matches money that arrives, and sends money out |
+| [Client portal](https://github.com/jenozblesson-dev/AI-Client-Portal) | Clients see their account and send requests |
+| [Complaints agent](https://github.com/jenozblesson-dev/AI-Complaints-Agent) | Logs complaints, tracks deadlines and prepares the reply |
+| [UK AML language model](https://github.com/jenozblesson-dev/AI-uk-aml) | A small language model about UK money laundering rules, trained from scratch. A separate project |
+
 ## Run it on your own computer
 
 You need Windows, Python 3.13 and [Ollama](https://ollama.com/).
